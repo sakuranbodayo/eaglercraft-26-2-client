@@ -78,3 +78,7 @@ The deployed GitHub Pages URL will be available at the repository's Pages addres
 - [展開したソースを見る](./eagler-realistic-shader-repo/)
 - Eaglercraft の **Import Pack... / ファイルを開く**から ZIP を読み込んでください。
 - リアルタイム影マップ、完全な PBR、地形の水面反射は README 記載のとおり非対応です。
+
+## Eaglercraft 26.4の自分用ビルド
+
+ビルド済みクライアントを再配布せず、公開ソースから自分でビルドする手順は [`eaglercraft-26-4-build-guide.md`](./eaglercraft-26-4-build-guide.md) を参照してください。
